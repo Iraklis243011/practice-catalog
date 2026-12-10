@@ -1,101 +1,112 @@
 [
   {
-    "id" : "ta-kvanta-acrd-pno",
+    "zipUrl" : "https://github.com/Iraklis243011/practice-plans/releases/download/packages/ta-kvanta-acrd-pno.practice",
+    "stepCount" : 5,
+    "title" : "Τα Κβάντα Acrd & Pno",
+    "description" : "2026-27",
     "tags" : [
       "TerpsisOrchesta"
     ],
-    "zipUrl" : "https://github.com/Iraklis243011/practice-plans/releases/download/packages/ta-kvanta-acrd-pno.practice",
     "thumbnailEmoji" : "🎵🔒",
-    "description" : "2026-27",
-    "stepCount" : 5,
-    "title" : "Τα Κβάντα Acrd & Pno"
+    "id" : "ta-kvanta-acrd-pno"
   },
   {
-    "id" : "ta-kvanta-acrd-pno-in-em",
-    "tags" : [
-
-    ],
     "zipUrl" : "https://github.com/Iraklis243011/practice-plans/releases/download/packages/ta-kvanta-acrd-pno-in-em.practice",
-    "thumbnailEmoji" : "🎵🔒",
-    "description" : "2026-27",
     "stepCount" : 5,
-    "title" : "Τα Κβάντα Acrd & Pno in Em"
-  },
-  {
-    "id" : "epilogos-mpakoylis",
+    "title" : "Τα Κβάντα Acrd & Pno in Em",
+    "description" : "2026-27",
     "tags" : [
 
     ],
+    "thumbnailEmoji" : "🎵🔒",
+    "id" : "ta-kvanta-acrd-pno-in-em"
+  },
+  {
     "zipUrl" : "https://github.com/Iraklis243011/practice-plans/releases/download/packages/epilogos-mpakoylis.practice",
-    "thumbnailEmoji" : "🎵🔒",
-    "description" : "2026-27",
     "stepCount" : 5,
-    "title" : "Επίλογος (Μπάκουλης)"
-  },
-  {
-    "id" : "dermatine-oyrane-mpakoylis",
+    "title" : "Επίλογος (Μπάκουλης)",
+    "description" : "2026-27",
     "tags" : [
 
     ],
+    "thumbnailEmoji" : "🎵🔒",
+    "id" : "epilogos-mpakoylis"
+  },
+  {
     "zipUrl" : "https://github.com/Iraklis243011/practice-plans/releases/download/packages/dermatine-oyrane-mpakoylis.practice",
-    "thumbnailEmoji" : "🎵🔒",
-    "description" : "2026-27",
     "stepCount" : 4,
-    "title" : "Δερμάτινε ουρανέ (Μπάκουλης)"
-  },
-  {
-    "id" : "gianni-moy-ntantos",
+    "title" : "Δερμάτινε ουρανέ (Μπάκουλης)",
+    "description" : "2026-27",
     "tags" : [
 
     ],
+    "thumbnailEmoji" : "🎵🔒",
+    "id" : "dermatine-oyrane-mpakoylis"
+  },
+  {
     "zipUrl" : "https://github.com/Iraklis243011/practice-plans/releases/download/packages/gianni-moy-ntantos.practice",
-    "thumbnailEmoji" : "🎵🔒",
-    "description" : "2026-27",
     "stepCount" : 4,
-    "title" : "Γιάννη μου (Ντάντος)"
-  },
-  {
-    "id" : "takoynia-gia-karfia-ntantos",
+    "title" : "Γιάννη μου (Ντάντος)",
+    "description" : "2026-27",
     "tags" : [
 
     ],
+    "thumbnailEmoji" : "🎵🔒",
+    "id" : "gianni-moy-ntantos"
+  },
+  {
     "zipUrl" : "https://github.com/Iraklis243011/practice-plans/releases/download/packages/takoynia-gia-karfia-ntantos.practice",
-    "thumbnailEmoji" : "🎵🔒",
-    "description" : "2026-27",
     "stepCount" : 3,
-    "title" : "Τακούνια για καρφιά (Ντάντος)"
-  },
-  {
-    "id" : "to-kapileio-chainides",
+    "title" : "Τακούνια για καρφιά (Ντάντος)",
+    "description" : "2026-27",
     "tags" : [
 
     ],
+    "thumbnailEmoji" : "🎵🔒",
+    "id" : "takoynia-gia-karfia-ntantos"
+  },
+  {
     "zipUrl" : "https://github.com/Iraklis243011/practice-plans/releases/download/packages/to-kapileio-chainides.practice",
-    "thumbnailEmoji" : "🎵🔒",
-    "description" : "2026-27",
     "stepCount" : 7,
-    "title" : "Το καπηλειό (Χαΐνηδες)"
-  },
-  {
-    "id" : "eicha-mia-agapi-mia-fora-chainides",
+    "title" : "Το καπηλειό (Χαΐνηδες)",
+    "description" : "2026-27",
     "tags" : [
 
     ],
+    "thumbnailEmoji" : "🎵🔒",
+    "id" : "to-kapileio-chainides"
+  },
+  {
     "zipUrl" : "https://github.com/Iraklis243011/practice-plans/releases/download/packages/eicha-mia-agapi-mia-fora-chainides.practice",
-    "thumbnailEmoji" : "🎵🔒",
-    "description" : "2026-27",
     "stepCount" : 4,
-    "title" : "Είχα μια αγάπη μια φορά (Χαΐνηδες)"
-  },
-  {
-    "id" : "opote-gyrnas-ntantos",
+    "title" : "Είχα μια αγάπη μια φορά (Χαΐνηδες)",
+    "description" : "2026-27",
     "tags" : [
 
     ],
-    "zipUrl" : "https://github.com/Iraklis243011/practice-plans/releases/download/packages/opote-gyrnas-ntantos.practice",
     "thumbnailEmoji" : "🎵🔒",
-    "description" : "2026-27",
+    "id" : "eicha-mia-agapi-mia-fora-chainides"
+  },
+  {
+    "zipUrl" : "https://github.com/Iraklis243011/practice-plans/releases/download/packages/opote-gyrnas-ntantos.practice",
     "stepCount" : 4,
-    "title" : "Όποτε γυρνάς (Ντάντος)"
+    "title" : "Όποτε γυρνάς (Ντάντος)",
+    "description" : "2026-27",
+    "tags" : [
+
+    ],
+    "thumbnailEmoji" : "🎵🔒",
+    "id" : "opote-gyrnas-ntantos"
+  },
+  {
+    "zipUrl" : "https://github.com/Iraklis243011/practice-plans/releases/download/packages/nero-sti-varka-ntantos.practice",
+    "stepCount" : 4,
+    "title" : "Νερό στη βάρκα (Ντάντος)",
+    "description" : "2026-27",
+    "tags" : [
+
+    ],
+    "thumbnailEmoji" : "🎵🔒",
+    "id" : "nero-sti-varka-ntantos"
   }
 ]
